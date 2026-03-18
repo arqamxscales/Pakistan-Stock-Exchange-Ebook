@@ -19,10 +19,6 @@ A comprehensive, professionally written ebook designed to guide both beginners a
 
 ## 📖 Quick Start
 
-### View Online
-Access the ebook directly in your browser:
-[**Read Online → PSX Ebook**](https://arqamxjay.github.io/Pakistan-Stock-Exchange-International-Political-Economy---Ebook/)
-
 ### Download PDF
 Download the complete ebook in PDF format:
 [**Download PDF**](docs/PSX-Ebook.pdf) (563 KB)
@@ -87,7 +83,7 @@ This comprehensive PSX guide has been meticulously researched and compiled to pr
 
 **First Published:** March 2026
 
-**Maintained by:** [@arqamxjay](https://github.com/arqamxjay)
+**Maintained by:** [@arqamxscales](https://github.com/arqamxscales)
 
 ## 🔗 Useful Resources
 
@@ -118,10 +114,6 @@ If you found this ebook helpful, please:
 
 ---
 
-## 🔗 Quick Links
-
-- **GitHub Pages**: https://arqamxjay.github.io/Pakistan-Stock-Exchange-International-Political-Economy---Ebook/
-- **GitHub Repository**: https://github.com/arqamxjay/Pakistan-Stock-Exchange-International-Political-Economy---Ebook
 
 ## 💼 Share on LinkedIn
 
